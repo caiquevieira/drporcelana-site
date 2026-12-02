@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M9NXX2CB');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Porcelana | Lentes de Porcelana em Osasco</title>
@@ -201,6 +208,9 @@ footer a:hover{color:#fff}
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9NXX2CB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <header id="top">
   <div class="wrap nav">
@@ -416,6 +426,11 @@ const MSG={
 document.querySelectorAll('[data-wa]').forEach(a=>{
   a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(MSG[a.dataset.wa]);
   a.target='_blank';a.rel='noopener';
+  // Evento para o GTM/GA4: diferencia lead paciente (b2c) x dentista (b2b)
+  a.addEventListener('click',()=>{
+    window.dataLayer=window.dataLayer||[];
+    dataLayer.push({event:'whatsapp_click',publico:a.dataset.wa,local_botao:(a.closest('section,header,footer')||{}).id||a.className||'flutuante'});
+  });
 });
 
 // Antes e depois (arrastar)
