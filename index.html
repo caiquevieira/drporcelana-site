@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Porcelana | Lentes de Porcelana em Osasco</title>
+<meta name="description" content="Dr. Porcelana: laboratório especializado em lentes de porcelana em Osasco/SP. Sorrisos naturais para pacientes e parceria de laboratório para dentistas e clínicas.">
+<meta property="og:title" content="Dr. Porcelana | Lentes de Porcelana">
+<meta property="og:description" content="Mais de 10.000 sorrisos transformados com lentes de porcelana.">
+<meta property="og:image" content="img/sorriso1.jpg">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#26304d; --navy-2:#1b2238; --beige:#ece4d9; --beige-2:#f6f2ec; --sand:#c9b9a3;
+  --ink:#1f2433; --muted:#6b6f7c; --white:#fff; --wa:#25d366;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --r:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--beige-2);line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;color:var(--navy)}
+h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+h2{font-size:clamp(2.1rem,4.5vw,3.3rem)}
+h3{font-size:1.6rem}
+.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);font-weight:600;margin-bottom:14px;display:block}
+.lead{font-size:1.08rem;color:var(--muted);max-width:560px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:500;font-size:.95rem;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-dark{background:var(--navy);color:#fff}.btn-dark:hover{background:var(--navy-2);transform:translateY(-2px)}
+.btn-line{border-color:var(--navy);color:var(--navy)}.btn-line:hover{background:var(--navy);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}.btn-light:hover{background:var(--beige)}
+.btn-line-light{border-color:rgba(255,255,255,.5);color:#fff}.btn-line-light:hover{background:#fff;color:var(--navy)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+header.scrolled{background:rgba(246,242,236,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(38,48,77,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;mix-blend-mode:multiply}
+.brand span{font-family:var(--serif);font-size:1.5rem;color:var(--navy);line-height:1}
+.brand small{display:block;font-size:.7rem;font-family:var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.menu{display:flex;gap:30px;align-items:center;font-size:.92rem}
+.menu a:not(.btn):hover{color:var(--sand)}
+.menu .btn{padding:11px 20px}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--navy);margin:7px 6px;transition:.3s}
+@media(max-width:900px){
+  .menu{position:fixed;top:78px;left:0;right:0;background:var(--beige-2);flex-direction:column;padding:26px;gap:20px;transform:translateY(-130%);transition:.35s;box-shadow:0 20px 40px rgba(0,0,0,.08)}
+  .menu.open{transform:none}
+  .burger{display:block}
+}
+
+/* hero */
+.hero{padding:150px 0 90px;background:linear-gradient(180deg,var(--beige) 0%,var(--beige-2) 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1 em{font-style:italic;color:var(--sand)}
+.hero .lead{margin:22px 0 34px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .main{border-radius:200px 200px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(38,48,77,.45)}
+.hero-visual .main img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:-28px;bottom:40px;background:#fff;border-radius:16px;padding:18px 22px;box-shadow:0 20px 40px -15px rgba(0,0,0,.2)}
+.badge b{font-family:var(--serif);font-size:2.2rem;color:var(--navy);font-weight:600;display:block;line-height:1}
+.badge span{font-size:.8rem;color:var(--muted)}
+@media(max-width:900px){.hero{padding-top:120px}.hero-grid{grid-template-columns:1fr}.badge{left:12px}}
+
+/* audience switch */
+.switch{margin-top:-40px;position:relative;z-index:2}
+.switch-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.switch a{display:flex;justify-content:space-between;align-items:center;padding:28px 30px;border-radius:var(--r);background:#fff;box-shadow:0 20px 50px -25px rgba(38,48,77,.3);transition:.25s}
+.switch a:hover{transform:translateY(-4px)}
+.switch a.dark{background:var(--navy);color:#fff}
+.switch a.dark h3{color:#fff}
+.switch p{font-size:.9rem;opacity:.75;margin-top:4px}
+.switch .arrow{font-size:1.6rem;flex-shrink:0;margin-left:14px}
+@media(max-width:700px){.switch-grid{grid-template-columns:1fr}}
+
+/* results / before-after */
+.results{background:var(--beige-2)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.ba-main{max-width:900px;margin:0 auto}
+.ba{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:16/8;user-select:none;-webkit-user-select:none;touch-action:pan-y;background:#ddd;box-shadow:0 30px 60px -30px rgba(38,48,77,.45)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .before{clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0)}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--pos,50%);width:54px;height:54px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);pointer-events:none;color:var(--navy)}
+.ba .knob svg{width:26px;height:26px}
+.ba .tag{position:absolute;bottom:16px;padding:6px 14px;border-radius:999px;background:rgba(27,34,56,.7);color:#fff;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;pointer-events:none;backdrop-filter:blur(4px)}
+.ba .tag.l{left:16px}.ba .tag.r{right:16px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;-webkit-appearance:none;appearance:none}
+.ba-hint{text-align:center;font-size:.85rem;color:var(--muted);margin-top:14px}
+.thumbs{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.thumbs button{width:96px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;opacity:.6;transition:.2s;background:none}
+.thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--navy)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+@media(max-width:600px){.ba{aspect-ratio:4/3}.thumbs button{width:54px}.thumbs{gap:8px}}
+
+/* B2C */
+.b2c{background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.two .img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.two .img img{width:100%;height:100%;object-fit:cover}
+.checks{list-style:none;margin:28px 0 34px;display:grid;gap:14px}
+.checks li{display:flex;gap:14px;align-items:flex-start}
+.checks li::before{content:"";flex-shrink:0;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--beige) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2326304d' stroke-width='3'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px}
+.step{padding:30px 26px;border-radius:var(--r);background:var(--beige-2)}
+.step .n{font-family:var(--serif);font-size:2.6rem;color:var(--sand);line-height:1}
+.step h4{font-size:1.02rem;margin:12px 0 6px;color:var(--navy);font-weight:600}
+.step p{font-size:.9rem;color:var(--muted)}
+.compare{margin-top:80px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare div{padding:34px;border-radius:var(--r);border:1px solid var(--beige)}
+.compare div.win{background:var(--navy);color:#fff;border-color:var(--navy)}
+.compare div.win h3{color:#fff}
+.compare ul{list-style:none;margin-top:16px;display:grid;gap:10px;font-size:.95rem}
+.compare li::before{content:"— ";opacity:.5}
+@media(max-width:900px){.two{grid-template-columns:1fr;gap:40px}.steps{grid-template-columns:1fr 1fr}.compare{grid-template-columns:1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* B2B */
+.b2b{background:var(--navy);color:#e9e6f0}
+.b2b h2,.b2b h3{color:#fff}
+.b2b .lead{color:#b9bccb}
+.b2b .eyebrow{color:var(--sand)}
+.lab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:50px 0}
+.lab-grid div{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4}
+.lab-grid img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.lab-grid div:hover img{transform:scale(1.05)}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feat{padding:28px;border-radius:var(--r);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.feat h4{color:#fff;font-weight:600;margin-bottom:8px;font-size:1rem}
+.feat p{font-size:.9rem;color:#b9bccb}
+.feat .ic{font-family:var(--serif);font-size:1.8rem;color:var(--sand);margin-bottom:12px}
+.b2b-cta{margin-top:56px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:36px 40px;border-radius:var(--r);background:var(--beige);color:var(--navy)}
+.b2b-cta h3{color:var(--navy)}
+@media(max-width:900px){.feats{grid-template-columns:1fr 1fr}.lab-grid{grid-template-columns:1fr 1fr 1fr;gap:8px}}
+@media(max-width:520px){.feats{grid-template-columns:1fr}.b2b-cta{padding:28px}}
+
+/* about */
+.about .img{aspect-ratio:4/5}.about .img img{object-position:60% 30%}
+.quote{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--navy);border-left:2px solid var(--sand);padding-left:20px;margin:26px 0}
+.stats{display:flex;gap:40px;margin-top:30px;flex-wrap:wrap}
+.stats b{font-family:var(--serif);font-size:2.6rem;color:var(--navy);display:block;line-height:1;font-weight:600}
+.stats span{font-size:.85rem;color:var(--muted)}
+
+/* gallery strip */
+.strip{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:14px;padding:0 14px 96px}
+.strip div{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4}
+.strip div:nth-child(2){aspect-ratio:auto}
+.strip img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.strip{grid-template-columns:1fr 1fr}.strip div:nth-child(2){grid-column:span 2;aspect-ratio:4/3;order:-1}}
+
+
+/* lifestyle video band */
+.film{position:relative;min-height:78vh;display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,34,56,.55),rgba(27,34,56,.75))}
+.film .wrap{position:relative;z-index:1}
+.film h2{color:#fff;font-size:clamp(2.2rem,5vw,3.8rem);max-width:820px;margin:0 auto}
+.film h2 em{color:var(--sand)}
+.film p{margin-top:18px;color:#d9dbe4;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem}
+
+/* faq */
+.faq{background:#fff}
+.faq-list{max-width:820px;margin:40px auto 0}
+details{border-bottom:1px solid var(--beige);padding:22px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:500;color:var(--navy);font-size:1.05rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;transition:.2s;color:var(--sand)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--beige)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:stretch}
+.info{display:grid;gap:22px;margin:30px 0}
+.info small{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.map{border-radius:var(--r);overflow:hidden;min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+footer{background:var(--navy-2);color:#9ea3b5;padding:44px 0;font-size:.85rem}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a:hover{color:#fff}
+
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="brand"><img src="img/logo.jpg" alt="Dr. Porcelana"><span>Dr. Porcelana<small>Lentes de porcelana</small></span></a>
+    <button class="burger" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <a href="#resultados">Resultados</a>
+      <a href="#pacientes">Para você</a>
+      <a href="#dentistas">Para dentistas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-dark" data-wa="b2c" href="#">Agendar avaliação</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Laboratório de lentes de porcelana · Osasco/SP</span>
+      <h1>A arte de criar <em>sorrisos</em> que parecem seus.</h1>
+      <p class="lead">Lentes de porcelana feitas uma a uma, com acabamento artesanal, cor natural e brilho que dura. Para quem quer transformar o sorriso e para quem quer entregar o melhor resultado aos seus pacientes.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-dark" href="#pacientes">Quero transformar meu sorriso</a>
+        <a class="btn btn-line" href="#dentistas">Sou dentista</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="main"><img src="img/arte.jpg" alt="Sorriso com lentes de porcelana Dr. Porcelana"></div>
+      <div class="badge"><b>+10.000</b><span>sorrisos transformados</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE SWITCH -->
+<div class="wrap switch">
+  <div class="switch-grid">
+    <a href="#pacientes" class="reveal"><div><h3>Sou paciente</h3><p>Quero lentes de porcelana com resultado natural</p></div><span class="arrow">→</span></a>
+    <a href="#dentistas" class="dark reveal"><div><h3>Sou dentista ou clínica</h3><p>Quero um laboratório parceiro para meus casos</p></div><span class="arrow">→</span></a>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<section class="results" id="resultados">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Antes e depois</span><h2>Resultados reais.<br>Arraste e compare.</h2></div>
+      <p class="lead">Casos reais finalizados com lentes Dr. Porcelana. Deslize a barra para ver a transformação.</p>
+    </div>
+    <div class="ba-main reveal">
+      <div class="ba" id="ba" style="--pos:50%">
+        <img class="after" id="baAfter" src="img/caso1-depois.jpg" alt="Depois">
+        <img class="before" id="baBefore" src="img/caso1-antes.jpg" alt="Antes">
+        <div class="line"></div>
+        <div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+        <span class="tag l">Antes</span><span class="tag r">Depois</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+      </div>
+      <p class="ba-hint">← Arraste para comparar →</p>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+  </div>
+</section>
+
+<!-- B2C -->
+<section class="b2c" id="pacientes">
+  <div class="wrap">
+    <div class="two">
+      <div class="img reveal"><img src="img/sorriso1.jpg" alt="Sorriso com lentes de porcelana"></div>
+      <div class="reveal">
+        <span class="eyebrow">Para você</span>
+        <h2>O sorriso que você sempre quis, sem parecer artificial.</h2>
+        <p class="lead" style="margin-top:18px">As lentes de porcelana são lâminas ultrafinas aplicadas sobre os dentes para corrigir cor, formato, tamanho e pequenos desalinhamentos. Cada peça é desenhada para o seu rosto.</p>
+        <ul class="checks">
+          <li>Cor natural e translúcida, que reflete a luz como um dente de verdade</li>
+          <li>Porcelana não mancha com café, vinho ou cigarro</li>
+          <li>Alta durabilidade com os cuidados corretos</li>
+          <li>Planejamento personalizado: formato e tom escolhidos para você</li>
+        </ul>
+        <a class="btn btn-dark" data-wa="b2c" href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>
+          Agendar minha avaliação</a>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal"><div class="n">01</div><h4>Avaliação</h4><p>Conversa e análise do seu sorriso, expectativas e saúde bucal.</p></div>
+      <div class="step reveal"><div class="n">02</div><h4>Planejamento</h4><p>Definição de formato, cor e proporção ideais para o seu rosto.</p></div>
+      <div class="step reveal"><div class="n">03</div><h4>Confecção</h4><p>Cada lente é produzida artesanalmente pelo nosso laboratório.</p></div>
+      <div class="step reveal"><div class="n">04</div><h4>Novo sorriso</h4><p>Aplicação, ajustes finais e orientações de cuidado.</p></div>
+    </div>
+
+    <div class="compare">
+      <div class="reveal"><h3>Resina</h3><ul><li>Pode manchar com o tempo</li><li>Perde brilho e precisa de polimentos</li><li>Menor durabilidade</li><li>Aparência menos natural</li></ul></div>
+      <div class="win reveal"><h3>Porcelana</h3><ul><li>Não mancha</li><li>Brilho e cor estáveis</li><li>Alta resistência e durabilidade</li><li>Translucidez de dente natural</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- B2B -->
+<section class="b2b" id="dentistas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Para dentistas e clínicas</span><h2>Seu laboratório parceiro em lentes de porcelana.</h2></div>
+      <p class="lead">Estética de alto padrão para os seus casos. Você cuida do paciente; nós entregamos peças que encantam na prova.</p>
+    </div>
+    <div class="lab-grid reveal">
+      <div><img src="img/lab1.jpg" alt="Lentes de porcelana no modelo"></div>
+      <div><img src="img/lab2.jpg" alt="Lentes de porcelana no modelo"></div>
+      <div><img src="img/lab3.jpg" alt="Lentes de porcelana no modelo"></div>
+    </div>
+    <div class="feats">
+      <div class="feat reveal"><div class="ic">i.</div><h4>Acabamento artesanal</h4><p>Estratificação e caracterização feitas peça a peça, com textura e translucidez naturais.</p></div>
+      <div class="feat reveal"><div class="ic">ii.</div><h4>Adaptação precisa</h4><p>Peças finas e bem adaptadas, que reduzem ajustes na cadeira.</p></div>
+      <div class="feat reveal"><div class="ic">iii.</div><h4>Contato direto</h4><p>Fale direto com quem produz o seu caso, do planejamento à entrega.</p></div>
+      <div class="feat reveal"><div class="ic">iv.</div><h4>Escala e constância</h4><p>Estrutura preparada para atender clínicas com volume, mantendo o padrão.</p></div>
+    </div>
+    <div class="b2b-cta reveal">
+      <div><h3>Envie seu próximo caso</h3><p>Fale com nosso comercial e conheça as condições para parceiros.</p></div>
+      <a class="btn btn-dark" data-wa="b2b" href="#">Quero ser parceiro</a>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE FILM -->
+<section class="film">
+  <video autoplay muted loop playsinline preload="metadata" poster="img/lifestyle-poster.jpg"><source src="img/lifestyle.mp4" type="video/mp4"></video>
+  <div class="wrap reveal">
+    <h2>Excelência não é um detalhe.<br><em>É o padrão.</em></h2>
+    <p>Dr. Porcelana · Lentes de porcelana</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="sobre">
+  <div class="wrap two">
+    <div class="reveal">
+      <span class="eyebrow">Quem está por trás</span>
+      <h2>Fernando Phillipi</h2>
+      <p class="quote">“Cada sorriso é uma obra única. Nosso trabalho é fazer a porcelana parecer natureza.”</p>
+      <p class="lead">Fundador da Dr. Porcelana, Fernando construiu um ecossistema dedicado exclusivamente às lentes de porcelana, unindo técnica de laboratório, olhar artístico e atendimento próximo a pacientes e dentistas.</p>
+      <div class="stats">
+        <div><b>+10.000</b><span>sorrisos transformados</span></div>
+        <div><b>100%</b><span>foco em porcelana</span></div>
+      </div>
+    </div>
+    <div class="img reveal"><img src="img/fernando.jpg" alt="Fernando Phillipi, fundador da Dr. Porcelana"></div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="reveal"><img src="img/caso4-depois.jpg" alt="Resultado lentes de porcelana" style="object-position:center"></div>
+  <div class="reveal"><img src="img/sorriso2.jpg" alt="Resultado lentes de porcelana"></div>
+  <div class="reveal"><img src="img/caso5-depois.jpg" alt="Resultado lentes de porcelana"></div>
+</div>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <div style="text-align:center" class="reveal"><span class="eyebrow">Dúvidas frequentes</span><h2>Perguntas que todo mundo faz</h2></div>
+    <div class="faq-list reveal">
+      <details><summary>Lente de porcelana fica com aparência artificial?</summary><p>Não quando é bem planejada. A cor, o formato e a translucidez são definidos para o seu rosto, justamente para o resultado parecer natural.</p></details>
+      <details><summary>Qual a diferença entre lente de porcelana e de resina?</summary><p>A porcelana não mancha, mantém o brilho e tem maior durabilidade. A resina é mais barata, mas tende a perder cor e brilho com o tempo e exige mais manutenção.</p></details>
+      <details><summary>Preciso desgastar os dentes?</summary><p>Depende do caso. Em muitas situações o preparo é mínimo. Isso é definido na avaliação com o dentista responsável.</p></details>
+      <details><summary>Quanto tempo dura uma lente de porcelana?</summary><p>Com higiene adequada e acompanhamento periódico, as lentes de porcelana têm alta durabilidade. Hábitos como ranger os dentes devem ser avaliados.</p></details>
+      <details><summary>Sou dentista. Como funciona a parceria?</summary><p>Fale com nosso comercial pelo WhatsApp. Explicamos o fluxo de envio de casos, prazos e condições para clínicas parceiras.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contato">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos conversar sobre o seu sorriso?</h2>
+      <div class="info">
+        <div><small>Endereço</small>Av. Hilário Pereira de Souza, 406 · Sala 402<br>Centro, Osasco – SP · 06010-170</div>
+        <div><small>WhatsApp</small><a data-wa="b2c" href="#">(11) 92514-3295</a></div>
+        <div><small>Instagram</small><a href="https://www.instagram.com/drporcelana/" target="_blank" rel="noopener">@drporcelana</a></div>
+      </div>
+      <div class="hero-ctas">
+        <a class="btn btn-dark" data-wa="b2c" href="#">Sou paciente</a>
+        <a class="btn btn-line" data-wa="b2b" href="#">Sou dentista</a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe loading="lazy" title="Mapa Dr. Porcelana" src="https://www.google.com/maps?q=Av.+Hil%C3%A1rio+Pereira+de+Souza,+406,+Osasco+-+SP,+06010-170&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="y"></span> Dr. Porcelana · Todos os direitos reservados</div>
+    <!-- PREENCHER: nome e número do CRO do responsável técnico (exigência do CFO para publicidade odontológica) -->
+    <div>Responsável técnico: [NOME] · CRO-SP [NÚMERO]</div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="b2c" href="#" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>
+</a>
+
+<script>
+// WhatsApp links com mensagem diferente para paciente (B2C) e dentista (B2B)
+const WA='5511925143295';
+const MSG={
+  b2c:'Olá! Vim pelo site e quero agendar uma avaliação para lentes de porcelana.',
+  b2b:'Olá! Sou dentista/clínica, vim pelo site e quero saber sobre a parceria com o laboratório Dr. Porcelana.'
+};
+document.querySelectorAll('[data-wa]').forEach(a=>{
+  a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(MSG[a.dataset.wa]);
+  a.target='_blank';a.rel='noopener';
+});
+
+// Antes e depois (arrastar)
+const CASES=[['img/caso1-antes.jpg','img/caso1-depois.jpg'],['img/caso2-antes.jpg','img/caso2-depois.jpg'],['img/caso3-antes.jpg','img/caso3-depois.jpg'],['img/caso4-antes.jpg','img/caso4-depois.jpg'],['img/caso5-antes.jpg','img/caso5-depois.jpg']];
+const ba=document.getElementById('ba'),range=ba.querySelector('input'),
+      bImg=document.getElementById('baBefore'),aImg=document.getElementById('baAfter'),
+      thumbs=document.getElementById('thumbs');
+range.addEventListener('input',e=>ba.style.setProperty('--pos',e.target.value+'%'));
+CASES.forEach((c,i)=>{
+  const b=document.createElement('button');
+  b.setAttribute('aria-label','Caso '+(i+1));
+  b.innerHTML='<img src="'+c[1]+'" alt="">';
+  if(!i)b.classList.add('on');
+  b.onclick=()=>{
+    bImg.src=c[0];aImg.src=c[1];
+    range.value=50;ba.style.setProperty('--pos','50%');
+    thumbs.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  };
+  thumbs.appendChild(b);
+});
+
+// Header e animações
+const hdr=document.querySelector('header');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
